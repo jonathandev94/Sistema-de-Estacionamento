@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Park-IT | Sistema de Estacionamento</title>
+    <link rel="stylesheet" href="estacionamento.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>🅿️ Park-IT System</h1>
+            <p>Insira as moedas para liberar o tempo</p>
+        </header>
+
+        <section class="display">
+            <div class="tarifas">
+                <span>R$ 1,00 - 30 min</span>
+                <span>R$ 1,50 - 60 min</span>
+                <span>R$ 3,00 - 120 min</span>
+            </div>
+
+            <div class="input-group">
+                <label for="valor">Valor Inserido (R$):</label>
+                <input type="number" id="valor" step="0.01" placeholder="Ex: 5.00">
+                <button id="btn-confirmar">Confirmar</button>
+            </div>
+        </section>
+
+        <section class="output" id="output">
+            <p id="mensagem-principal">Aguardando pagamento...</p>
+            <div id="detalhes"></div>
+        </section>
+    </main>
+
+    <script src="estacionamento.js"></script>
+</body>
+</html>
